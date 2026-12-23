@@ -3,12 +3,6 @@
 -- You can split plugin definitions into multiple files in this directory
 
 return {
-  { -- Dashboard
-    "nvimdev/dashboard-nvim",
-    event = "UIEnter",
-    opts = require("configs.dashboard-nvim"),
-  },
-
   -- { -- Colorscheme
   --   "catppuccin/nvim",
   --   lazy = false,

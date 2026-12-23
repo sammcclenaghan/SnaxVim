@@ -4,6 +4,9 @@ local function config()
   -- Specify the config filenames to set up language servers (NOT the Mason package name)
   -- See available filenames: https://github.com/neovim/nvim-lspconfig/tree/master/lsp
   local servers = {
+    "biome",
+    "ruby_lsp",
+    "tsc",
     -- "lua_ls",
     -- "basedpyright",
   }
@@ -30,6 +33,14 @@ local function config()
   --     },
   --   },
   -- })
+
+  -- Biome is the only JS/TS formatter
+  lsp.config("tsc", {
+    on_init = function(client)
+      client.server_capabilities.documentFormattingProvider = false
+      client.server_capabilities.documentRangeFormattingProvider = false
+    end,
+  })
 
   lsp.inlay_hint.enable(true)
 

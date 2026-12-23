@@ -13,6 +13,7 @@ local function config()
       default = {
         "buffer",
         "lsp",
+        "snippets",
         "path",
       },
       min_keyword_length = function(args)

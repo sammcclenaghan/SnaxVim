@@ -22,7 +22,10 @@ api.nvim_create_autocmd("FileType", {
       wo.foldlevel = 99
       wo.foldmethod = "expr"
       wo.foldtext = ""
-      vim.bo.indentexpr = "v:lua.require('nvim-treesitter').indentexpr()"
+
+      if lang ~= "ruby" then
+        vim.bo.indentexpr = "v:lua.require('nvim-treesitter').indentexpr()"
+      end
     end
   end,
 })

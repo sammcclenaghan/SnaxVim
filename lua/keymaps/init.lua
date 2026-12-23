@@ -88,5 +88,4 @@ end, { desc = "LSP Toggle Inlay Hint" })
 
 -- plugins
 require("keymaps.conform")
-require("keymaps.nvim-dap")
-require("keymaps.nvim-dap-view")
+require("keymaps.oil")

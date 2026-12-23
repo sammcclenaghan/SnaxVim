@@ -10,7 +10,6 @@ o.shiftwidth = 0
 o.tabstop = 2
 o.ignorecase = true
 o.smartcase = true
-opt.listchars = { tab = " ‥", trail = "-", nbsp = "␣", eol = "↲", space = "·", extends = "»", precedes = "«" }
 o.modeline = false
 o.mouse = "a"
 o.scrolloff = 5
@@ -27,3 +26,7 @@ diagnostic.config({
   signs = { text = { [sev.ERROR] = "󰅚", [sev.WARN] = "󰀪", [sev.INFO] = "󰋽", [sev.HINT] = "󰌶" } },
   virtual_text = true,
 })
+
+vim.cmd.colorscheme("retrobox")
+
+require("vim._core.ui2").enable()
